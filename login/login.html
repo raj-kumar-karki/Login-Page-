@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elegant Login Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    }
+
+    .login-container{
+      width:350px;
+      background:#fff;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+      text-align:center;
+    }
+
+    .login-container h2{
+      margin-bottom:25px;
+      color:#333;
+      font-size:30px;
+    }
+
+    .input-box{
+      margin-bottom:20px;
+      text-align:left;
+    }
+
+    .input-box label{
+      display:block;
+      margin-bottom:8px;
+      color:#555;
+      font-weight:bold;
+    }
+
+    .input-box input{
+      width:100%;
+      padding:12px;
+      border:1px solid #ccc;
+      border-radius:10px;
+      outline:none;
+      transition:0.3s;
+    }
+
+    .input-box input:focus{
+      border-color:#ff758c;
+      box-shadow:0 0 8px rgba(255,117,140,0.4);
+    }
+
+    .login-btn{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      background:#ff758c;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .login-btn:hover{
+      background:#ff4f70;
+    }
+
+    .extra-links{
+      margin-top:15px;
+      font-size:14px;
+    }
+
+    .extra-links a{
+      text-decoration:none;
+      color:#ff758c;
+      font-weight:bold;
+    }
+
+    .extra-links a:hover{
+      text-decoration:underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <form>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="login-btn">Login</button>
+
+      <div class="extra-links">
+        <p>Forgot Password? <a href="#">Click Here</a></p>
+        <p style="margin-top:8px;">
+          Don't have an account? <a href="#">Sign Up</a>
+        </p>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
